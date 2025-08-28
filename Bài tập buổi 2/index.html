@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Giới thiệu bản thân - Lê Minh Đạo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #007AFF; /* Màu xanh dương của Apple */
+            --secondary-color: #5AC8FA; /* Màu xanh dương nhạt hơn */
+            --highlight-color: #FF2D55; /* Màu đỏ nổi bật */
+            --background-gradient-start: #f0f2f5;
+            --background-gradient-end: #e0e4eb;
+            --card-background: rgba(255, 255, 255, 0.9); /* Nền hơi trong suốt */
+            --shadow-light: rgba(0, 0, 0, 0.08);
+            --shadow-medium: rgba(0, 0, 0, 0.15);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(to bottom right, var(--background-gradient-start), var(--background-gradient-end));
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 15px var(--shadow-medium);
+            position: relative;
+            overflow: hidden;
+        }
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.1);
+            transform: rotate(20deg);
+            pointer-events: none;
+        }
+        h1 {
+            margin: 0;
+            font-size: 48px;
+            font-weight: 700;
+            text-shadow: 2px 2px 8px var(--shadow-light);
+        }
+        h2 {
+            margin: 15px 0 0;
+            font-size: 28px;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: 40px auto;
+            background: var(--card-background);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px var(--shadow-medium), 0 0 15px var(--shadow-light) inset;
+            backdrop-filter: blur(10px); /* Hiệu ứng kính mờ */
+            -webkit-backdrop-filter: blur(10px); /* Hỗ trợ Safari */
+            border: 1px solid rgba(255, 255, 255, 0.3); /* Viền mờ */
+            flex-grow: 1;
+        }
+        img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid var(--primary-color);
+            display: block;
+            margin: 0 auto 30px;
+            object-fit: cover;
+            box-shadow: 0 5px 15px var(--shadow-medium);
+            transition: transform 0.3s ease;
+        }
+        img:hover {
+            transform: scale(1.05);
+        }
+        p {
+            text-align: center;
+            line-height: 1.8;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+        .container h2 {
+            text-align: center;
+            font-size: 32px;
+            color: var(--primary-color);
+            margin-top: 40px;
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+        table {
+            width: 70%;
+            margin: 25px auto 40px;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px var(--shadow-light);
+        }
+        table, th, td {
+            border: none;
+        }
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        th {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        td {
+            background-color: rgba(255, 255, 255, 0.95);
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: var(--highlight-color);
+            text-decoration: underline;
+        }
+        .highlight {
+            color: var(--highlight-color);
+            font-weight: 700;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            background: var(--primary-color);
+            color: white;
+            padding: 20px;
+            font-size: 16px;
+            box-shadow: 0 -4px 15px var(--shadow-medium);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Xin chào, mình là <span class="highlight">Lê Minh Đạo</span></h1>
+        <h2>Trang giới thiệu bản thân</h2>
+    </header>
+
+    <div class="container">
+        <img src='/Users/leminhdao168/Documents/học tập/web/IMG_2815 2.JPG' alt="Ảnh đại diện">
+
+        <p>
+            Xin chào! Mình tên là <span class="highlight">Lê Minh Đạo</span>.  
+            Mình hiện đang là sinh viên với mã số <span class="highlight">B24DCCC052</span>.  
+            Sở thích của mình là học lập trình và khám phá những công nghệ mới.
+        </p>
+
+        <h2>Thông tin cá nhân</h2>
+        <table>
+            <tr>
+                <th>Họ và tên</th>
+                <td>Lê Minh Đạo</td>
+            </tr>
+            <tr>
+                <th>MSV</th>
+                <td>B24DCCC052</td>
+            </tr>
+            <tr>
+                <th>Ngày sinh</th>
+                <td>16/08/2006</td>
+            </tr>
+            <tr>
+                <th>Giới tính</th>
+                <td>Nam</td>
+            </tr>
+        </table>
+
+        <p>
+            Bạn có thể kết nối với mình qua 
+            <a href="https://github.com/Hip168" target="_blank">Github</a> 
+            hoặc gửi email cho mình.
+        </p>
+    </div>
+
+    <footer>
+        &copy; 2025 - Trang cá nhân của Lê Minh Đạo
+    </footer>
+</body>
+</html>
